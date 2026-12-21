@@ -1,0 +1,4 @@
+build/
+*.plugin/
+Shader.hpp
+.DS_Store
